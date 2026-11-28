@@ -1,0 +1,16 @@
+{
+  "model": {
+    "path": "saved_summary_model",
+    "max_length": 150,
+    "min_length": 30
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "reload": true
+  },
+  "api": {
+    "title": "AI Text Summarization API",
+    "version": "1.0.0"
+  }
+}
